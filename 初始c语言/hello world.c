@@ -1,7 +1,7 @@
-include<stdio.h>
+#include<stdio.h>
 int main()
 {
-    printf("hello world");
-    return 0;
+    printf("12+31 = %d",12+31);
     
+    return 0;    
 }

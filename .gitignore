@@ -1,0 +1,12 @@
+# 编译产物
+*.exe
+*.obj
+*.out
+
+# Visual Studio 缓存
+.vs/
+Debug/
+Release/
+
+# WorkBuddy
+.workbuddy/
