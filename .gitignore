@@ -2,11 +2,28 @@
 *.exe
 *.obj
 *.out
+*.o
+*.ilk
+*.idb
+*.pdb
+*.ipch
 
-# Visual Studio 缓存
+# Visual Studio 缓存与中间目录
 .vs/
 Debug/
 Release/
+x64/
+project_c/**/*.tlog
+project_c/**/*.lastbuildstate
+project_c/**/*.recipe
+project_c/**/*.command
+project_c/**/*.vsidx
+project_c/**/*.log
+project_c/**/*.db
+project_c/**/*.json
 
 # WorkBuddy
 .workbuddy/
+
+# ---- 例外：资料目录通过 Git LFS 完整跟踪 ----
+!资料/**
